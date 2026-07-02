@@ -1,8 +1,11 @@
 function changeText(){
 
-    document.getElementById("title").innerHTML = "Welcome to My Website!";
+    title.innerHTML = "Welcome!";
+    title.style.color = "red";
+    title.style.marginLeft = "100px";
 
-    document.getElementById("title").style.color = "red";
+    text.innerHTML = "I Love JavaScript!";
+    text.style.color = "purple";
 
-
+    btn.style.display = "none";
 }
